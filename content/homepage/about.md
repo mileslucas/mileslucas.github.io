@@ -1,11 +1,11 @@
 ---
 title: Miles Lucas
 draft: false
-role: Ph.D. Student
+role: Brazz Prize Fellow
 avatar: images/self.jpeg
 organization:
-  name: Institute for Astronomy
-  url: http://www.ifa.hawaii.edu
+  name: University of Arizona
+  url: https://astro.arizona.edu/person/miles-lucas
 social:
   - icon: github
     iconPack: fab
@@ -43,13 +43,13 @@ widget:
 
 ## About Me
 
-I was born in Denver and grew up in Eastern Iowa. I completed my undergraduate degree in physics with minors in astronomy and computer science at Iowa State University in 2019. Currently I am a Ph.D. student at the Institute for Astronomy at University of Hawai'i at Mānoa. I earned my M.S. in astronomy in 2021. **I am currently finishing my Ph.D. project (Winter 24 - Spring 25) and am actively seeking post-doctoral opportunities in high-contrast instrumentation and protoplanetary disk imaging.**
+I was born in Denver and grew up in Eastern Iowa. I completed my undergraduate degree in physics with minors in astronomy and computer science at Iowa State University in 2019. I earned my M.S. and Ph.D. at the Institute for Astronomy at University of Hawai'i at Mānoa with a dissertation titled, "High-contrast Imaging and Polarimetry at Solar-System Scales". I am currently the [Alan P. Brass postdoctoral prize fellow](https://astro.arizona.edu/alan-brass-prize-fellowship-instrumentation-and-technology-development) at the University of Arizona's Steward Observatory.
 
 ## Research Interests
 
 ### High-contrast Imaging
 
-My Ph.D. research revolved around upgrading the visible-light high-contrast polarimeter [SCExAO/VAMPIRES](https://www.naoj.org/Projects/SCEXAO/scexaoWEB/030openuse.web/040vampires.web/indexm.html). I find the intersection of optics, systems engineering, programming, and data management interesting and fulfilling, and I specialize in polarimetric instrumentation. Polarimetry is a highly effective tool for studying circumstellar disks and I have pioneered new observational techniques for SCExAO which enable simultaneous polarimetric differential imaging with three high-contrast instruments (VAMPIRES, FastPDI, and CHARIS).
+My Ph.D. research revolved around upgrading the visible-light high-contrast polarimeter [SCExAO/VAMPIRES](https://www.naoj.org/Projects/SCEXAO/scexaoWEB/030openuse.web/040vampires.web/indexm.html). I find the intersection of optics, systems engineering, programming, and data management interesting and fulfilling, and I specialize in polarimetric instrumentation. Polarimetry is a highly effective tool for studying circumstellar disks and I have pioneered new observational techniques for SCExAO which enable simultaneous polarimetric differential imaging with three high-contrast instruments (VAMPIRES, FastPDI, and CHARIS). I am currently working with [MagAO-X](https://xwcl.science/) designing and optimizng its polarimetric mode.
 
 ### Programming
 I enjoy using programming to solve astronomical problems and provide tools for other astronomers. I specialize in image processing, data processing pipelines, and Bayesian statistical modeling. I am proficient in Python and Julia, and have contributed many open-source packages in both languages. Check out my code on [GitHub](https://github.com/mileslucas).
