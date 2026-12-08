@@ -9,19 +9,19 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
         with:
           submodules: true
           fetch-depth: 0
       - name: Setup NPM
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
       - name: Install Node modules
         run: npm install
       - name: Install v0.9.3 hugo-eureka
         run: git checkout v0.9.3
         working-directory: ./themes/eureka
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@v3
         with:
           # Pinned: Hugo >= 0.156 removed .Site.Data (used by hugo-eureka v0.9.3)
           # and newer releases sandbox Node, which breaks the theme's PostCSS step.
@@ -30,7 +30,7 @@ jobs:
       - name: Build
         run: hugo --minify
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
