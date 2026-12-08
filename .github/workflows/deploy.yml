@@ -23,7 +23,10 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
         with:
-          hugo-version: 'latest'
+          # Pinned: Hugo >= 0.156 removed .Site.Data (used by hugo-eureka v0.9.3)
+          # and newer releases sandbox Node, which breaks the theme's PostCSS step.
+          hugo-version: '0.127.0'
+          extended: true
       - name: Build
         run: hugo --minify
       - name: Deploy
