@@ -1,7 +1,7 @@
 ---
 title: Miles Lucas
 draft: false
-role: Brazz Prize Fellow
+role: Brass Prize Fellow
 avatar: images/self.jpeg
 organization:
   name: University of Arizona
@@ -43,7 +43,7 @@ widget:
 
 ## About Me
 
-I was born in Denver and grew up in Eastern Iowa. I completed my undergraduate degree in physics with minors in astronomy and computer science at Iowa State University in 2019. I earned my M.S. and Ph.D. at the Institute for Astronomy at University of Hawai'i at Mānoa with a dissertation titled, "High-contrast Imaging and Polarimetry at Solar-System Scales". I am currently the [Alan P. Brass postdoctoral prize fellow](https://astro.arizona.edu/alan-brass-prize-fellowship-instrumentation-and-technology-development) at the University of Arizona's Steward Observatory.
+I was born in Denver and grew up in Eastern Iowa. I completed my undergraduate degree in physics with minors in astronomy and computer science at Iowa State University in 2019. I earned my M.S. and Ph.D. at the Institute for Astronomy at University of Hawai'i at Mānoa with a dissertation titled, "High-contrast Imaging and Polarimetry at Solar-System Scales". I am currently the [Alan P. Brass postdoctoral prize fellow in instrumentation](https://astro.arizona.edu/alan-brass-prize-fellowship-instrumentation-and-technology-development) at the University of Arizona's Steward Observatory.
 
 ## Research Interests
 
