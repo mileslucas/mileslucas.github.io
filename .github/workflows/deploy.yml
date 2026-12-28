@@ -5,6 +5,10 @@ on:
     branches:
       - main
 
+# Least privilege: only allow pushing the built site to the gh-pages branch.
+permissions:
+  contents: write
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -16,7 +20,7 @@ jobs:
       - name: Setup NPM
         uses: actions/setup-node@v7
       - name: Install Node modules
-        run: npm install
+        run: npm ci
       - name: Install v0.9.3 hugo-eureka
         run: git checkout v0.9.3
         working-directory: ./themes/eureka
